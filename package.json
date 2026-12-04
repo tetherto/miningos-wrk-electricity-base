@@ -46,8 +46,8 @@
   },
   "devDependencies": {
     "brittle": "3.16.3",
-    "fastify": "5.12.1",
-    "@tetherto/miningos-mock-control-service": "git+https://github.com/tetherto/miningos-mock-control-service.git",
+    "fastify": "5.12.8",
+    "@tetherto/miningos-mock-control-service": "git+https://github.com/tetherto/miningos-mock-control-service.git#v1.1.0",
     "standard": "17.1.2"
   }
 }
